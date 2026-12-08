@@ -1,4 +1,4 @@
-FROM google/cloud-sdk:594.0.1-alpine
+FROM google/cloud-sdk:595.0.0-alpine
 
 COPY LICENSE README.md /
 
